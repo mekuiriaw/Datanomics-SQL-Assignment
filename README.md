@@ -1,8 +1,8 @@
 # Datanomics-SQL-Assignment
 Datanomics SQL Assignment
 
-===========================================================================
---Project one---
+**===========================================================================**
+***--Project one---***
 ===========================================================================
 CREATE TEMPORARY TABLE new_customer (
     first_name VARCHAR(45) NOT NULL,
